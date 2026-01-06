@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>Document</title>
+        <style>
+            body{
+                background: rgb(235, 235, 235);
+                text-align: center;
+            }
+            input{
+                padding: 10px;
+                font: 1em Arial;
+                border: 1px solid rgb(212, 212, 212);
+                border-radius: 5px;
+                margin: 10px 5px 0 5px;
+                width: 50px;
+            }
+            span{
+                padding: 10px;
+                font: 1em Arial;
+                border: 1px solid rgb(212, 212, 212);
+                background: white;
+                border-radius: 5px;
+                margin: 10px 5px 0 5px;
+                width: 50px;
+            }
+            select{
+                padding: 10px;
+                font: 1em Arial;
+                border: 1px solid rgb(212, 212, 212);
+                border-radius: 5px;
+                margin: 10px 5px 0 5px;
+                width: 50px;
+            }
+            button{
+                padding: 10px 20px;
+                background: rgba(64, 153, 13, 0.87);
+                font: bold 1em Arial;
+                color: white;
+                border: none;
+                border-radius: 5px;
+            }
+            h1{
+                background: white;
+                padding: 10px;
+                text-align: center;
+                display: inline-block;
+                border-radius: 10px;
+                border: 1px solid rgb(212, 212, 212);
+                font-family: Arial;
+            }
+            h2{
+                background: white;
+                padding: 10px;
+                text-align: center;
+                display: inline-block;
+                border-radius: 10px;
+                border: 1px solid rgb(212, 212, 212);
+                font-family: Arial;
+            }
+        </style>
+    </head>
+    <body>
+        <input type="number" id="a" />
+        <select id="sec">
+            <option>+</option>
+            <option>-</option>
+            <option>*</option>
+            <option>/</option>
+        </select>
+        <input type="number" id="b" />
+        <button onclick="hesabla()"> = </button>
+        <span id="cavab"></span>
+
+        <script>
+            function hesabla() {
+                let a = document.getElementById('a')
+                let b = document.getElementById('b')
+                let sec = document.getElementById('sec')
+                let cavab = document.getElementById('cavab')
+
+                cavab.innerHTML = eval(a.value + sec.value + b.value)
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: rgb(235, 235, 235);
+            text-align: center;
+        }
+        input{
+            padding: 10px;
+            font: 1em Arial;
+            border: 1px solid rgb(212, 212, 212);
+            border-radius: 5px;
+            margin: 10px 5px 0 5px;
+            width: 50px;
+        }
+        button{
+            padding: 10px;
+            background: rgba(64, 153, 13, 0.87);
+            font: bold 1em Arial;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        h1{
+            background: white;
+            padding: 10px;
+            text-align: center;
+            display: inline-block;
+            border-radius: 10px;
+            border: 1px solid rgb(212, 212, 212);
+            font-family: Arial;
+        }
+        h2{
+            background: white;
+            padding: 10px;
+            text-align: center;
+            display: inline-block;
+            border-radius: 10px;
+            border: 1px solid rgb(212, 212, 212);
+            font-family: Arial;
+        }
+    </style>
+</head>
+<body>
+    <h1>Düzbucaqlının Sahəsini Və Perimetrini Ölçmək İstədiyiniz Rəqəmi Yazın</h1>
+    <br>
+    <input type="number" id="a">
+    <input type="number" id="b">
+    <button onclick="hesabla()">Hesabla</button>
+    <br>
+    <h2 id="sahe"></h2>
+    <br>
+    <h2 id="per"></h2>
+
+    <script>
+        let a = document.getElementById ('a')
+        let b = document.getElementById ('b')
+        let sahe = document.getElementById ('sahe')
+        let per = document.getElementById ('per')
+
+        function hesabla(){
+            sahe.innerHTML =`Sadəsi = ${a.value * b.value}`
+            per.innerHTML =`Perimetri = ${+a.value + +b.value + +a.value + +b.value}`
+        }
+    </script>
+</body>
+</html>

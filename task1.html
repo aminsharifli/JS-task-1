@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{background: rgb(235, 235, 235);}
+        input{
+            padding: 10px;
+            font: 1em Arial;
+            border: 1px solid rgb(212, 212, 212);
+            border-radius: 5px;
+            margin: 30px 5px 0 5px;
+        }
+        button{
+            padding: 10px;
+            background: rgba(64, 153, 13, 0.87);
+            font: bold 1em Arial;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        .cart{
+            background: white;
+            padding: 30px 150px;
+            text-align: center;
+            display: inline-block;
+            margin: 30px;
+            border-radius: 10px;
+            border: 1px solid rgb(212, 212, 212);
+            font-family: Arial;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" placeholder="Adınızı yazın" id="ad">
+    <input type="text" placeholder="Soyadınızı yazın" id="sad">
+    <input type="text" placeholder="İxtisasınızı yazın" id="ixt">
+    <input type="text" placeholder="Qrupunuzu yazın" id="qrp">
+    <button onclick="elave()">Profilə Əlavə et</button>
+    <br>
+    <div class="cart">
+        <h1>Profil</h1>
+        <h3 id="ism">Ad:</h3>
+        <h3 id="sism">Soyad:</h3>
+        <h3 id="ixti">Ixtisas:</h3>
+        <h3 id="qrup">Qrup:</h3>
+    </div>
+
+    <script>
+        let ad = document.getElementById('ad')
+        let sad = document.getElementById('sad')
+        let ixt = document.getElementById('ixt')
+        let qrp = document.getElementById('qrp')
+        let ism = document.getElementById('ism')
+        let sism = document.getElementById('sism')
+        let ixti = document.getElementById('ixti')
+        let qrup = document.getElementById('qrup')
+
+        function elave(){
+            ism.innerHTML = `Ad: ${ad.value}`
+            sism.innerHTML = `Soyad: ${sad.value}`
+            ixti.innerHTML = `Ixtisas: ${ixt.value}`
+            qrup.innerHTML = `Qrup: ${qrp.value}`
+        }
+    </script>
+</body>
+</html>
